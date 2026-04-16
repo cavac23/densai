@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Densai - Contactos</title>
+    <link rel="stylesheet" href="css/contactos.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="nav-container">
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="imagenes/logo-Densai.png" alt="Logo Densai" class="logo-animado">
+            </div>
+            <!-- BUSCADOR -->
+            <div class="search-bar">
+                <input type="text" id="buscador" placeholder="Busca productos para tu hogar...">
+                <button type="button" id="btnBuscar">🔍</button>
+            </div>
+            <!-- USUARIO -->
+            <div class="user-menu">
+                <div class="perfil-menu">
+                    <span class="perfil-inicio">👤</span>
+                    <div class="perfil-desplegable">
+                        <a href="#">Iniciar sesión</a>
+                    </div>
+                </div>
+
+                <span>Mi Carrito</span>
+                <span class="cart">🛒 (<span id="contador">0</span>)</span>
+            </div>
+        </div>
+        <!-- NAV CATEGORÍAS -->
+        <nav class="category-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="dormitorio.html">Dormitorio</a></li>
+                <li><a href="comedor.html">Comedor</a></li>
+                <li><a href="electrodomesticos.html">Electrodomésticos</a></li>
+                <li><a href="tecnologia.html">Tecnología</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main">
+        <section class="content-grid">
+            <form id="form-contacto" action="#" method="post">
+                <div class="contacto-titulo">
+                    <h2>Suscríbete</h2>
+                    <p>A nuestra página y recibe novedades Densai</p>
+                </div>
+                <div class="contacto-info">
+                    <h3>Datos Personales</h3>
+                    <input type="text" placeholder="Nombre" required class="campo-info">
+                    <input type="text" placeholder="Apellido" required class="campo-info">
+                    <input type="text" placeholder="País" required class="campo-info">
+                    <input type="text" placeholder="Provincia" required class="campo-info">
+                    <input type="text" placeholder="Ciudad" required class="campo-info">
+                </div>
+                <div class="contacto-info">
+                    <h3>Datos de Contacto</h3>
+                    <input type="number" placeholder="Teléfono" class="campo-info">
+                    <input type="email" placeholder="E-mail" required class="campo-info">
+                </div>
+                <div class="contacto-info">
+                    <h3>Preferencias</h3>
+                    <p>¿Sobre que temas te gustaría recibir novedades?</p>
+                    <div class="preferencias-info">
+                        <label> <input type="checkbox" class="checkbox-info">Descuentos</label>
+                        <label> <input type="checkbox" class="checkbox-info">Promociones</label>
+                        <label> <input type="checkbox" class="checkbox-info">Hogar</label>
+                        <label> <input type="checkbox" class="checkbox-info">Decoración</label>
+                        <label> <input type="checkbox" class="checkbox-info">Tendencias</label>
+                        <label> <input type="checkbox" class="checkbox-info">Novedades</label>
+                    </div>
+                </div>
+                <button type="submit" id="btn-contacto" class="btn-contacto">Suscribirme</button>
+            </form>
+
+            <section class="mapa-ubicacion" aria-label="Nuestra ubicación">
+                <h3>Nuestra ubicación</h3>
+                <p>Visítanos y conoce más de Densai</p>
+                <div class="mapa-contenedor">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7979.581143895748!2d-78.43120577733482!3d-0.2136880608730964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sec!4v1776280334643!5m2!1ses-419!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <h3>Suscríbete para recibir ofertas</h3>
+            <div class="footer-form">
+                <input type="email" placeholder="Correo electrónico">
+                <button>Registrarse</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h4>Atención al cliente</h4>
+                <ul>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Seguimiento de pedidos</a></li>
+                    <li><a href="#">Ayuda</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Tiendas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Más</h4>
+                <ul>
+                    <li><a href="#">Marketplace</a></li>
+                    <li><a href="#">Empresas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>Ventas: 099-999-9999</p>
+                <p>Soporte: 1800-000-000</p>
+                <a href="#">Chat en vivo</a><br>
+                <a href="#">Contáctanos</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Densai. Todos los derechos reservados.</p>
+            <div class="footer-extra">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Accesibilidad</a>
+            </div>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com/AlmacenesSukasa/" target="_blank">
+                <img src="imagenes/extras/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/almacenessukasa/" target="_blank">
+                <img src="imagenes/extras/instagram.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/593XXXXXXXXX" target="_blank">
+                <img src="imagenes/extras/whatsapp.png" alt="WhatsApp">
+            </a>
+        </div>
+    </footer>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

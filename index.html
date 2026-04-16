@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Densai</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="nav-container">
+            <!-- LOGO COMPIAR PARA TODAS LAS PANTALLAS -->
+            <div class="logo">
+                <img src="imagenes/logo-Densai.png" alt="Logo Densai" class="logo-animado">
+            </div>
+            <!-- BUSCADOR -->
+            <div class="search-bar">
+                <input type="text" id="buscador" placeholder="Busca productos para tu hogar...">
+                <button type="button" id="btnBuscar">🔍</button>
+            </div>
+            <!-- USUARIO -->
+            <div class="user-menu">
+                <div class="perfil-menu">
+                    <span class="perfil-inicio">👤</span>
+                    <div class="perfil-desplegable">
+                        <a href="#">Iniciar sesión</a>
+                    </div>
+                </div>
+
+                <span>Mi Carrito</span>
+                <span class="cart">🛒 (<span id="contador">0</span>)</span>
+            </div>
+        </div>
+        <!-- CATEGORÍAS -->
+        <nav class="category-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="dormitorio.html">Dormitorio</a></li>
+                <li><a href="comedor.html">Comedor</a></li>
+                <li><a href="electrodomesticos.html">Electrodomésticos</a></li>
+                <li><a href="tecnologia.html">Tecnología</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- VIDEO -->
+        <section class="video-section">
+            <video title="Video Densai" autoplay muted loop playinline src="video/sylvox_0.mp4" controls></video>
+        </section>
+        <!-- NOVEDADES -->
+        <section class="novedades-section">
+            <h2>Novedades</h2>
+
+            <div class="carousel" id="carousel">
+                <div class="carousel-track" id="carousel-track">
+                    <img src="imagenes/comedor/Comedor4.jpg" alt="Comedor">
+                    <img src="imagenes/dormitorio/forro.jpg" alt="forro">
+                    <img src="imagenes/electrodomesticos/kitchen system.jpg" alt="Kitchen System">
+                    <img src="imagenes/tecnologia/tecnologia7.jpg" alt="Tv">
+                    <img src="imagenes/comedor/Comedor8.jpg" alt="Comedor">
+                    <img src="imagenes/dormitorio/lampara-caf.jpg" alt="Lampara">
+
+                    <img src="imagenes/comedor/Comedor4.jpg" alt="Comedor">
+                    <img src="imagenes/dormitorio/forro.jpg" alt="forro">
+                    <img src="imagenes/electrodomesticos/kitchen system.jpg" alt="Kitchen System">
+                    <img src="imagenes/tecnologia/tecnologia7.jpg" alt="Tv">
+                    <img src="imagenes/comedor/Comedor8.jpg" alt="Comedor">
+                    <img src="imagenes/dormitorio/lampara-caf.jpg" alt="Lampara">
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta-container">
+            <h2 class="titulo-oferta">Ofertas de la Semana</h2>
+            <div class="tarjetas-grid">
+                <div class="tarjeta-producto">
+                    <h2>Batidora de inmersión</h2>
+                    <img src="imagenes/electrodomesticos/batidora max.jpg" alt="Batidora de inmersión">
+                    <h2 class="brand">1 K+ comprados el mes pasado</h2>
+                    <p class="name">Batidora de inmersión de mano con cable turelar, juego de licuadoras de mano.</p>
+                    <p class="price">35.99</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <h2>YUSWKO Espumador de leche</h2>
+                    <img src="imagenes/electrodomesticos/batidora mini.jpg" alt="Espumador">
+                    <h2 class="brand">2 K+ comprados el mes pasado</h2>
+                    <p class="name">Espumador de leche recargable USB de mano.</p>
+                    <p class="price">20.99</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <h2>CHEFMAN Freidora de aire</h2>
+                    <img src="imagenes/electrodomesticos/freidora.jpg" alt="freidora CHEFMAN">
+                    <h2 class="brand">2.5 K+ comprados el mes pasado</h2>
+                    <p class="name">Freidora de aire digital multifuncional + asador, deshidratador</p>
+                    <p class="price">79.91</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <h2>Horno Microondas BLACK+DECKER</h2>
+                    <img src="imagenes/electrodomesticos/horno.jpg" alt="Horno Microondas">
+                    <h2 class="brand">1 K+ comprados el mes pasado</h2>
+                    <p class="name">Microondas digital con puerta giratoria.</p>
+                    <p class="price">79.99</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <h2>Kitchen System Ninja Mega</h2>
+                    <img src="imagenes/electrodomesticos/kitchen system.jpg" alt="Kitchen System">
+                    <h2 class="brand">1.5 K+ comprados el mes pasado</h2>
+                    <p class="name">Licuadora de tamaño completo</p>
+                    <p class="price">179.99</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <h2>Olla de presión</h2>
+                    <img src="imagenes/electrodomesticos/olla presion.jpg" alt="Olla de presión">
+                    <h2 class="brand">1.7 K+ comprados el mes pasado</h2>
+                    <p class="name">Olla de presión multiuso programable</p>
+                    <p class="price">139.99</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <h3>Suscríbete para recibir ofertas</h3>
+            <div class="footer-form">
+                <input type="email" placeholder="Correo electrónico">
+                <button>Registrarse</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h4>Atención al cliente</h4>
+                <ul>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Seguimiento de pedidos</a></li>
+                    <li><a href="#">Ayuda</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Tiendas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Más</h4>
+                <ul>
+                    <li><a href="#">Marketplace</a></li>
+                    <li><a href="#">Empresas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>Ventas: 099-999-9999</p>
+                <p>Soporte: 1800-000-000</p>
+                <a href="#">Chat en vivo</a><br>
+                <a href="#">Contáctanos</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Densai. Todos los derechos reservados.</p>
+            <div class="footer-extra">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Accesibilidad</a>
+            </div>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com/AlmacenesSukasa/" target="_blank">
+                <img src="imagenes/extras/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/almacenessukasa/" target="_blank">
+                <img src="imagenes/extras/instagram.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/593XXXXXXXXX" target="_blank">
+                <img src="imagenes/extras/whatsapp.png" alt="WhatsApp">
+            </a>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
